@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategoriler - TuQuiz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <h1>TuQuiz</h1>
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <span id="user-greeting" style="color: #64ffda; margin-right: 20px;"></span>
+                    <a href="index.html">Ana Sayfa</a>
+                    <a href="#" id="logout-link">Çıkış Yap</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="categories-page">
+            <h2>Kategori Seçin</h2>
+            <p class="subtitle">Hangi alanda bilginizi test etmek istersiniz?</p>
+            
+            <div class="categories-grid">
+                <div class="category-card" data-category="network">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Ağ Güvenliği</h3>
+                    <p>Ağ protokolleri, güvenlik duvarları ve saldırı türleri</p>
+                    <button class="btn-category">Seç</button>
+                </div>
+                
+                <div class="category-card" data-category="cryptography">
+                    <i class="fas fa-key"></i>
+                    <h3>Kriptografi</h3>
+                    <p>Şifreleme algoritmaları ve güvenlik protokolleri</p>
+                    <button class="btn-category">Seç</button>
+                </div>
+                
+                <div class="category-card" data-category="ethical-hacking">
+                    <i class="fas fa-user-secret"></i>
+                    <h3>Etik Hack</h3>
+                    <p>Sızma testleri ve güvenlik açıkları</p>
+                    <button class="btn-category">Seç</button>
+                </div>
+                
+                <div class="category-card" data-category="web-security">
+                    <i class="fas fa-globe"></i>
+                    <h3>Web Güvenliği</h3>
+                    <p>OWASP, XSS, SQL enjeksiyonu ve güvenlik açıkları</p>
+                    <button class="btn-category">Seç</button>
+                </div>
+                
+               
+            </div>
+            
+            <div class="difficulty-selector">
+                <h3>Zorluk Seviyesi</h3>
+                <div class="difficulty-options">
+                    <button class="difficulty-btn" data-difficulty="easy">Kolay</button>
+                    <button class="difficulty-btn active" data-difficulty="medium">Orta</button>
+                    <button class="difficulty-btn" data-difficulty="hard">Zor</button>
+                </div>
+            </div>
+            
+            <div class="start-quiz-container">
+                <button id="start-quiz-btn" class="btn-primary" disabled>Yarışmaya Başla</button>
+                <p id="quiz-info" style="margin-top: 10px; color: #8892b0; font-size: 0.9rem; display: none;"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 TuQuiz - Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

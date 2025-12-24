@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yarışma - TuQuiz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <h1>TuQuiz</h1>
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <span id="quiz-user" style="color: #64ffda;"></span>
+                </div>
+            </nav>
+        </header>
+
+        <main class="quiz-page">
+            <div class="quiz-header">
+                <div class="quiz-info">
+                    <h2 id="quiz-category">Ağ Güvenliği</h2>
+                    <p id="quiz-difficulty">Zorluk: Orta</p>
+                </div>
+                
+                <div class="quiz-stats">
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span id="timer">60</span> saniye
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-question-circle"></i>
+                        Soru: <span id="current-question">1</span>/<span id="total-questions">10</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-star"></i>
+                        Puan: <span id="score">0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quiz-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            
+            <div class="quiz-content">
+                <div class="question-container">
+                    <h3 id="question-text">Buraya soru gelecek</h3>
+                </div>
+                
+                <div class="answers-container">
+                    <div class="answer-row">
+                        <button class="answer-btn" data-answer="a">
+                            <span class="answer-letter">A</span>
+                            <span class="answer-text" id="answer-a">Cevap A</span>
+                        </button>
+                        <button class="answer-btn" data-answer="b">
+                            <span class="answer-letter">B</span>
+                            <span class="answer-text" id="answer-b">Cevap B</span>
+                        </button>
+                    </div>
+                    <div class="answer-row">
+                        <button class="answer-btn" data-answer="c">
+                            <span class="answer-letter">C</span>
+                            <span class="answer-text" id="answer-c">Cevap C</span>
+                        </button>
+                        <button class="answer-btn" data-answer="d">
+                            <span class="answer-letter">D</span>
+                            <span class="answer-text" id="answer-d">Cevap D</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="quiz-controls">
+                    <button id="next-btn" class="btn-primary" disabled>Sonraki Soru</button>
+                    <button id="finish-btn" class="btn-secondary">Yarışmayı Bitir</button>
+                </div>
+            </div>
+            
+            <div class="quiz-feedback" id="feedback">
+                <p id="feedback-text"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 TuQuiz - Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuQuiz - Siber Güvenlik Yarışması</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <h1>TuQuiz</h1>
+                </div>
+                <div class="nav-links">
+                    <a href="#" id="home-link">Ana Sayfa</a>
+                    <a href="#" id="register-link">Kayıt Ol</a>
+                    <a href="#" id="login-link">Giriş Yap</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Siber Güvenlik Bilgi Yarışması</h2>
+                    <p>Bilginizi test edin, kendinizi geliştirin ve sıralamada üst sıralara çıkın!</p>
+                    <button id="start-btn" class="btn-primary">Hemen Başla</button>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-lock"></i>
+                </div>
+            </section>
+
+            <section class="features">
+                <h3>Neden TuQuiz?</h3>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-brain"></i>
+                        <h4>Bilgi Testi</h4>
+                        <p>Siber güvenlik bilginizi test edin.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-trophy"></i>
+                        <h4>Yarışma</h4>
+                        <p>Diğer kullanıcılarla yarışın.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Gelişim</h4>
+                        <p>Bilginizi geliştirin.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 TuQuiz - Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+
+    <!-- Giriş Modalı -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Giriş Yap</h2>
+            <form id="login-form">
+                <input type="text" id="login-username" placeholder="Kullanıcı Adı" required>
+                <button type="submit" class="btn-primary">Giriş Yap</button>
+            </form>
+            <p>Henüz hesabınız yok mu? <a href="#" id="register-from-login">Kayıt Ol</a></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
